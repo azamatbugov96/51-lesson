@@ -62,16 +62,13 @@ pip install -r requirements.txt
 
 pip install flet requests
 
-### Тест открытия приложения
-
-<img src="https://github.com/user-attachments/assets/1fc127cf-589c-46db-80f8-2e05d7370c35" width="489" alt="test_open">
-
-Краткое описание: что проверяет тест и что должно произойти.
-
 
 4. Запуск приложения
 
 Запустите скрипт через созданное виртуальное окружение:
+
+![test_open]("https://github.com/user-attachments/assets/8d62816d-a853-4915-8021-ee968866e92b")
+
 
 python src/main.py
 
