@@ -62,6 +62,12 @@ pip install -r requirements.txt
 
 pip install flet requests
 
+### Тест открытия приложения
+
+<img src="https://github.com/user-attachments/assets/1fc127cf-589c-46db-80f8-2e05d7370c35" width="489" alt="test_open">
+
+Краткое описание: что проверяет тест и что должно произойти.
+
 
 4. Запуск приложения
 
@@ -86,6 +92,4 @@ python src/main.py
 📝 Лицензия
 
 Проект распространяется под лицензией MIT. Подробности см. в файле LICENSE. ```
-
-![test_open](https://github.com/user-attachments/assets/1fc127cf-589c-46db-80f8-2e05d7370c35)
 
