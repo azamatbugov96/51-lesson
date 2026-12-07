@@ -67,7 +67,8 @@ pip install flet requests
 
 Запустите скрипт через созданное виртуальное окружение:
 ---
-![test_open](https://github.com/user-attachments/assets/8d62816d-a853-4915-8021-ee968866e92b)
+<img width="300" height="300" alt="Generated encryption key for our system!" src="https://github.com/user-attachments/assets/15b49386-81e0-4a82-9f99-a4c6dd0a006a" />
+
 
 
 python src/main.py
