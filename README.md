@@ -87,5 +87,5 @@ python src/main.py
 
 Проект распространяется под лицензией MIT. Подробности см. в файле LICENSE. ```
 
-![Kviz](https://github.com/user-attachments/assets/1fc127cf-589c-46db-80f8-2e05d7370c35)
+![test_open](https://github.com/user-attachments/assets/1fc127cf-589c-46db-80f8-2e05d7370c35)
 
