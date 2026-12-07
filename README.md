@@ -66,10 +66,6 @@ pip install flet requests
 4. Запуск приложения
 
 Запустите скрипт через созданное виртуальное окружение:
----
-![test_open](https://github.com/user-attachments/assets/15b49386-81e0-4a82-9f99-a4c6dd0a006a)
-
-
 
 python src/main.py
 
